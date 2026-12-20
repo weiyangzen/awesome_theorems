@@ -353,3 +353,7 @@ It is not yet a finished formal proof library, and it should not pretend to be o
 
 What it already gives you is a serious map.  
 What it is building toward is a serious engine. ⚡
+
+## License
+
+**All Rights Reserved + No Claude Exclusion** (`LicenseRef-All-Rights-Reserved-No-Claude`) — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies (any third-party or upstream materials remain governed by their original licenses).
