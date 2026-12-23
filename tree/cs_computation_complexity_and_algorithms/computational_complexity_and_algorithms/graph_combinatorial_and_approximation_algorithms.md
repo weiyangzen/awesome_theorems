@@ -1,0 +1,39 @@
+# Graph, Combinatorial & Approximation Algorithms (图算法、组合优化与近似算法理论)
+
+- **Path**: `computer_science` → `cs_computation_complexity_and_algorithms` → `computational_complexity_and_algorithms` → `graph_combinatorial_and_approximation_algorithms`
+- **Records in Leaf**: `30` (showing page `1/1`)
+- **Boundary**: 涵盖最大流最小割定理、最短路与最小生成树拟阵理论、匹配算法、PCP近似硬度、原始-对偶与半定规划舍入近似比。
+- **Cross-Links**: `paths_cycles_tournaments_and_decompositions`, `convex_nonconvex_and_minimax_optimization`
+
+| ID | Kind | Title | Mechanical Verification | Consensus | Rights Policy | Source |
+|---|---|---|---|---|---|---|
+| `AI4M-C-000134` | `theorem` | APX-完备性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000135` | `theorem` | MAX-SNP-完备性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000136` | `theorem` | PCP与不可近似性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000137` | `theorem` | Håstad不可近似性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000139` | `theorem` | Goemans-Williamson算法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000140` | `theorem` | Arora-Rao-Vazirani定理 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000141` | `theorem` | Sherali-Adams/Lasserre层级 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000142` | `theorem` | Raghavendra定理 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000143` | `theorem` | CSP二分定理 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000154` | `theorem` | Dijkstra算法正确性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000155` | `theorem` | Bellman-Ford算法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000156` | `theorem` | Floyd-Warshall算法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000157` | `theorem` | Kruskal算法正确性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000158` | `theorem` | Prim算法正确性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000159` | `theorem` | 最大流最小割定理 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000160` | `theorem` | Edmonds-Karp算法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000161` | `theorem` | Dinic算法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000162` | `theorem` | Push-Relabel算法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000163` | `theorem` | Hopcroft-Karp算法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000174` | `theorem` | 最优子结构性质 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000175` | `theorem` | 重叠子问题性质 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000176` | `theorem` | 贪心选择性质 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000177` | `theorem` | 活动选择问题 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000178` | `theorem` | Huffman编码最优性 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000179` | `theorem` | 矩阵链乘法 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000180` | `theorem` | 最长公共子序列 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000181` | `theorem` | 编辑距离 | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000182` | `theorem` | 背包问题DP | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000183` | `theorem` | 区间调度DP | `unformalized` | `proved_accepted` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
+| `AI4M-C-000138` | `conjecture` | UG猜想 | `unformalized` | `open_conjecture` | `UNLICENSED_OR_RESTRICTED_POINTER_ONLY` | [UNKNOWN_PROSE_CATALOG](https://github.com/weiyangzen/awesome_theorems/tree/archive/pre-refactor-stage5.1-5f70c78) |
