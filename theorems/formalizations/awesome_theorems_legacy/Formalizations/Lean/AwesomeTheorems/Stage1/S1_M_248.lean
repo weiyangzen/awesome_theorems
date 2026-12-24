@@ -1018,13 +1018,13 @@ def c008OseledetsPackageLeafBudgets : List OseledetsPackageLeafBudget := [
 /-- The C008 package split contains exactly the five requested public packages. -/
 theorem c008OseledetsPackageLeafBudgets_length :
     c008OseledetsPackageLeafBudgets.length = 5 := by
-  native_decide
+  decide
 
 /-- Every C008 local leaf is explicitly budgeted at the M0387 `<= 100` threshold. -/
 theorem c008OseledetsPackageLeafBudgets_all_le_100 :
     c008OseledetsPackageLeafBudgets.all
       (fun row => row.budgetStepLimit ≤ c008LeafBudgetLimit) = true := by
-  native_decide
+  decide
 
 /--
 The normalized hypotheses and conclusion expose each C008 package-local target.
@@ -1131,7 +1131,7 @@ def c011NoCompletedStateRetainsRepoLocalIntegrationDebt : Bool :=
 /-- The C011 public synchronization handoff lists the expected four target classes. -/
 theorem c011PublicSurfaceSyncTargets_length :
     c011PublicSurfaceSyncTargets.length = 4 := by
-  native_decide
+  decide
 
 theorem c011PublicDocsEditedByChild_eq_false :
     c011PublicDocsEditedByChild = false :=

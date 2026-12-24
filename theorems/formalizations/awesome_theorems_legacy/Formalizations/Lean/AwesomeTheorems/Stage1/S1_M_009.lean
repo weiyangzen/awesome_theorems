@@ -524,13 +524,13 @@ def auxiliaryCoreLeafBudgetLedger : List AuxiliaryCoreLeafBudget := [
 /-- The auxiliary-core split is nonempty. -/
 theorem auxiliaryCoreLeafBudgetLedger_nonempty :
     auxiliaryCoreLeafBudgetLedger ≠ [] := by
-  native_decide
+  decide
 
 /-- Every auxiliary-core row has an M0387-compatible proposed leaf budget. -/
 theorem auxiliaryCoreLeafBudgetLedger_withinM0387Budget :
     auxiliaryCoreLeafBudgetLedger.all
       AuxiliaryCoreLeafBudget.withinM0387BudgetBool = true := by
-  native_decide
+  decide
 
 /--
 No auxiliary-core row is a repo-local completion claim.
@@ -540,7 +540,7 @@ This is the gate that keeps the A08 split from being misread as proof closure.
 theorem auxiliaryCoreLeafBudgetLedger_notRepoLocalCompletion :
     auxiliaryCoreLeafBudgetLedger.all
       AuxiliaryCoreLeafBudget.notRepoLocalCompletionBool = true := by
-  native_decide
+  decide
 
 /-- The terminal lower-bound package is explicitly present in the audit tree. -/
 theorem explicitLowerBoundInequality_mem_audit :
@@ -1154,27 +1154,27 @@ def theoremLevelAuditTable : List TheoremLevelAuditRow := [
 /-- The A09 theorem-level audit table is present and nonempty. -/
 theorem theoremLevelAuditTable_nonempty :
     theoremLevelAuditTable ≠ [] := by
-  native_decide
+  decide
 
 /-- Every A09 theorem-level row is explicitly non-completing repo-locally. -/
 theorem theoremLevelAuditTable_notRepoLocalCompletion :
     theoremLevelAuditTable.all
       TheoremLevelAuditRow.notRepoLocalCompletedBool = true := by
-  native_decide
+  decide
 
 /-- The A09 table names the local normalized Baker statement shape. -/
 theorem theoremLevelAuditTable_contains_statementShape :
     ∃ row ∈ theoremLevelAuditTable,
       row.modulePath = "AwesomeTheorems.Stage1.S1_M_009" ∧
         row.theoremName = "StatementShape" := by
-  native_decide
+  decide
 
 /-- The A09 table names the public statement-only Baker namespace surface. -/
 theorem theoremLevelAuditTable_contains_publicStatement :
     ∃ row ∈ theoremLevelAuditTable,
       row.modulePath = "AwesomeTheorems.NumberTheory.THM_M_0396" ∧
         row.theoremName = "Statement" := by
-  native_decide
+  decide
 
 /--
 Stage1 A10 build-gate decision.

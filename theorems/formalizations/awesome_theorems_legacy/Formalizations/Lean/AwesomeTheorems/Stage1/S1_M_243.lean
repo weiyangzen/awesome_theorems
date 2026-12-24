@@ -615,13 +615,13 @@ def c003KrylovPackageLeafBudgets : List KrylovPackageLeafBudget := [
 /-- The C003 package split contains exactly the eight requested public packages. -/
 theorem c003KrylovPackageLeafBudgets_length :
     c003KrylovPackageLeafBudgets.length = 8 := by
-  native_decide
+  decide
 
 /-- Every C003 package row is explicitly budgeted at the M0387 `<= 100` threshold. -/
 theorem c003KrylovPackageLeafBudgets_all_le_100 :
     c003KrylovPackageLeafBudgets.all
       (fun row => row.budgetStepLimit ≤ c003LeafBudgetLimit) = true := by
-  native_decide
+  decide
 
 /-- C003 is ready for public backfill as an open package ledger. -/
 def c003PackageSplitReadyForPublicBackfill : Bool :=

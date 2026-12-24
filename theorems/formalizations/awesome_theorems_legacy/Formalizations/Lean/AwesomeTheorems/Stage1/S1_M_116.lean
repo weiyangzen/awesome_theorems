@@ -146,7 +146,7 @@ def mathlibPoincareSourcePin : MathlibSourcePin where
 /-- Sanity check: the requested Poincare source module is included in the anchor list. -/
 theorem mathlibPoincareSourceModule_mem_anchorModules :
     mathlibPoincareSourceModule ∈ mathlibAnchorModules := by
-  native_decide
+  decide
 
 /-- Sanity check: the PUB-02 source pin records the requested revision. -/
 theorem mathlibPoincareSourcePin_revision :
@@ -244,7 +244,7 @@ def thmM0583CompletionPermitted : Bool :=
 /-- Checked sanity theorem for the PUB-05 completion gate. -/
 theorem thmM0583CompletionPermitted_eq_false :
     thmM0583CompletionPermitted = false := by
-  native_decide
+  decide
 
 /-- Human-readable PUB-05 status for public backfill. -/
 def formalizationDebtUntilTerminalClosure : String :=
@@ -402,12 +402,12 @@ def leafBudgetLedger : List LeafBudgetItem := [
 
 /-- The current local leaf ledger has twelve rows. -/
 theorem leafBudgetLedger_length : leafBudgetLedger.length = 12 := by
-  native_decide
+  decide
 
 /-- The current local leaf ledger stays within the M0387 `<=100` row budget. -/
 theorem leafBudgetLedger_length_le_100 :
     leafBudgetLedger.length ≤ theoremTreeLeafBudgetLimit := by
-  native_decide
+  decide
 
 /-! ## PUB-09 theorem-tree package split -/
 
@@ -617,28 +617,28 @@ def theoremTreePackageSplit : List TheoremTreePackage := [
 /-- The PUB-09 theorem tree is split into exactly three packages. -/
 theorem theoremTreePackageSplit_length :
     theoremTreePackageSplit.length = 3 := by
-  native_decide
+  decide
 
 /-- The invariant package has a local leaf ledger under the M0387 cap. -/
 theorem invariantPackageLeafLedger_length_le_100 :
     invariantPackageLeafLedger.length ≤ theoremTreeLeafBudgetLimit := by
-  native_decide
+  decide
 
 /-- The homotopy-sphere bridge package has a local leaf ledger under the M0387 cap. -/
 theorem homotopySphereBridgePackageLeafLedger_length_le_100 :
     homotopySphereBridgePackageLeafLedger.length ≤ theoremTreeLeafBudgetLimit := by
-  native_decide
+  decide
 
 /-- The Freedman/topological-surgery package has a local leaf ledger under the M0387 cap. -/
 theorem freedmanTopologicalSurgeryPackageLeafLedger_length_le_100 :
     freedmanTopologicalSurgeryPackageLeafLedger.length ≤ theoremTreeLeafBudgetLimit := by
-  native_decide
+  decide
 
 /-- Checked PUB-09 sanity theorem: every package ledger is below the leaf cap. -/
 theorem theoremTreePackageSplit_all_leaf_ledgers_le_100 :
     theoremTreePackageSplit.all
       (fun package => package.leafLedger.length ≤ theoremTreeLeafBudgetLimit) = true := by
-  native_decide
+  decide
 
 /--
 PUB-09 completion gate.
@@ -793,7 +793,7 @@ def externalTerminalProofCandidateFound : Bool :=
 /-- Checked PUB-08 sanity theorem: no external terminal proof candidate was found. -/
 theorem externalTerminalProofCandidateFound_eq_false :
     externalTerminalProofCandidateFound = false := by
-  native_decide
+  decide
 
 /--
 Checked PUB-08 sanity theorem: neither audited external anchor is imported as a
@@ -822,12 +822,12 @@ def pub08ExternalProofIntegrationBlocker : String :=
 /-- Sanity check: the PUB-06 repository appears in the audited-anchor list. -/
 theorem leanMillenniumPrizeProblems_mem_auditedExternalLeanAnchors :
     "lean-dojo/LeanMillenniumPrizeProblems" ∈ auditedExternalLeanAnchors := by
-  native_decide
+  decide
 
 /-- Sanity check: the PUB-07 repository appears in the audited-anchor list. -/
 theorem googleDeepMindFormalConjectures_mem_auditedExternalLeanAnchors :
     "google-deepmind/formal-conjectures" ∈ auditedExternalLeanAnchors := by
-  native_decide
+  decide
 
 /-! ## PUB-10 public-surface synchronization gate -/
 
@@ -899,13 +899,13 @@ theorem pub10PublicSurfaceSynchronizationGate_no_repoLocalIntegrationDebtRetaine
 /-- Checked PUB-10 gate: public backfill must not be a terminal completion upgrade. -/
 theorem pub10PublicSurfaceSynchronizationGate_no_completionUpgrade :
     pub10PublicSurfaceSynchronizationGate.completionUpgradePermitted = false := by
-  native_decide
+  decide
 
 /-- Checked PUB-10 gate: the blueprint is one of the stable merge targets. -/
 theorem pub10Stage1Blueprint_mem_stablePublicMergeTargets :
     "Docs/Stage1_Blueprint.md" ∈
       pub10PublicSurfaceSynchronizationGate.stablePublicMergeTargets := by
-  native_decide
+  decide
 
 /-! ## Audit probes -/
 

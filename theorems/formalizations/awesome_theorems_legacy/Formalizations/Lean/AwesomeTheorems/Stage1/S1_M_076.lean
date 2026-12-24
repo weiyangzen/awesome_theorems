@@ -375,7 +375,7 @@ def c006LocalCftPackageSplit : List C006LocalCftPackageRow := [
 /-- The C006 local-CFT split has exactly the five requested packages. -/
 theorem c006LocalCftPackageSplit_length :
     c006LocalCftPackageSplit.length = 5 := by
-  native_decide
+  decide
 
 /-- One leaf in the C006 local `<=100` theorem-tree ledger. -/
 structure C006LocalCftLeafRow where
@@ -560,43 +560,43 @@ def c006LocalCftLeafLedger : List C006LocalCftLeafRow := [
 /-- The C006 local-CFT ledger records twenty independent leaves. -/
 theorem c006LocalCftLeafLedger_length :
     c006LocalCftLeafLedger.length = 20 := by
-  native_decide
+  decide
 
 /-- Every C006 local-CFT leaf is budgeted at most 100 local proof steps. -/
 theorem c006LocalCftLeafLedger_budget_le_100 :
     (c006LocalCftLeafLedger.map (fun row => row.budgetLimit)).all
       (fun n => decide (n <= 100)) = true := by
-  native_decide
+  decide
 
 /-- The norm-subgroup package has its own four-leaf ledger. -/
 theorem c006NormSubgroupsLeafCount :
     (c006LocalCftLeafLedger.filter
       (fun row => row.packageId == "LCFT-P01-norm-subgroups")).length = 4 := by
-  native_decide
+  decide
 
 /-- The local-reciprocity package has its own four-leaf ledger. -/
 theorem c006LocalReciprocityLeafCount :
     (c006LocalCftLeafLedger.filter
       (fun row => row.packageId == "LCFT-P02-local-reciprocity")).length = 4 := by
-  native_decide
+  decide
 
 /-- The unramified-Frobenius package has its own four-leaf ledger. -/
 theorem c006UnramifiedFrobeniusLeafCount :
     (c006LocalCftLeafLedger.filter
       (fun row => row.packageId == "LCFT-P03-unramified-frobenius")).length = 4 := by
-  native_decide
+  decide
 
 /-- The ramified-compatibility package has its own four-leaf ledger. -/
 theorem c006RamifiedCompatibilityLeafCount :
     (c006LocalCftLeafLedger.filter
       (fun row => row.packageId == "LCFT-P04-ramified-compatibility")).length = 4 := by
-  native_decide
+  decide
 
 /-- The existence-theorem package has its own four-leaf ledger. -/
 theorem c006ExistenceTheoremLeafCount :
     (c006LocalCftLeafLedger.filter
       (fun row => row.packageId == "LCFT-P05-existence-theorem")).length = 4 := by
-  native_decide
+  decide
 
 /--
 C006 completion gate.

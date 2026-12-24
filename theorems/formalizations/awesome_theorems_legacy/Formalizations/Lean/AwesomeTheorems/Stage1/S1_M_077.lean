@@ -299,7 +299,7 @@ revision.
 -/
 theorem externalClassFieldTheory_mathlibRevision_mismatch :
     externalClassFieldTheoryMathlibRevision ≠ localLakeMathlibRevision := by
-  native_decide
+  decide
 
 /--
 External `kbuzzard/ClassFieldTheory` uses the same Lean toolchain as this
@@ -400,7 +400,7 @@ def c004IdeleClassApiDesignRows : List C004IdeleClassApiDesignRow := [
 /-- The C004 API design note has exactly the five requested components. -/
 theorem c004IdeleClassApiDesignRows_length :
     c004IdeleClassApiDesignRows.length = 5 := by
-  native_decide
+  decide
 
 /--
 The C004 design note intentionally leaves norm maps as formalization debt rather
@@ -512,7 +512,7 @@ def c005AdeleIdeleBridgeRows : List C005AdeleIdeleBridgeRow := [
 /-- The C005 bridge table has the six requested additive/multiplicative boundary rows. -/
 theorem c005AdeleIdeleBridgeRows_length :
     c005AdeleIdeleBridgeRows.length = 6 := by
-  native_decide
+  decide
 
 /--
 The C005 bridge intentionally leaves the restricted-product topology audit as
@@ -601,7 +601,7 @@ def c006GlobalCftPackageSplit : List C006GlobalCftPackageRow := [
 /-- The C006 split has exactly the four requested packages. -/
 theorem c006GlobalCftPackageSplit_length :
     c006GlobalCftPackageSplit.length = 4 := by
-  native_decide
+  decide
 
 /-- One unchecked future leaf in the C006 local `<=100` ledger. -/
 structure C006GlobalCftLeafRow where
@@ -786,37 +786,37 @@ def c006GlobalCftLeafLedger : List C006GlobalCftLeafRow := [
 /-- The C006 split records twenty independent future leaves. -/
 theorem c006GlobalCftLeafLedger_length :
     c006GlobalCftLeafLedger.length = 20 := by
-  native_decide
+  decide
 
 /-- Every C006 future leaf is budgeted at most 100 local proof steps. -/
 theorem c006GlobalCftLeafLedger_budget_le_100 :
     (c006GlobalCftLeafLedger.map (fun row => row.budgetLimit)).all
       (fun n => decide (n <= 100)) = true := by
-  native_decide
+  decide
 
 /-- The local-reciprocity package has its own five-leaf ledger. -/
 theorem c006LocalReciprocityLeafCount :
     (c006GlobalCftLeafLedger.filter
       (fun row => row.packageId == "CFT-P01-local-reciprocity")).length = 5 := by
-  native_decide
+  decide
 
 /-- The local-global product package has its own five-leaf ledger. -/
 theorem c006LocalGlobalProductLeafCount :
     (c006GlobalCftLeafLedger.filter
       (fun row => row.packageId == "CFT-P02-local-global-product")).length = 5 := by
-  native_decide
+  decide
 
 /-- The existence-theorem package has its own five-leaf ledger. -/
 theorem c006ExistenceTheoremLeafCount :
     (c006GlobalCftLeafLedger.filter
       (fun row => row.packageId == "CFT-P03-existence-theorem")).length = 5 := by
-  native_decide
+  decide
 
 /-- The uniqueness/functoriality package has its own five-leaf ledger. -/
 theorem c006UniquenessFunctorialityLeafCount :
     (c006GlobalCftLeafLedger.filter
       (fun row => row.packageId == "CFT-P04-uniqueness-functoriality")).length = 5 := by
-  native_decide
+  decide
 
 /--
 C006 completion gate.
@@ -903,7 +903,7 @@ def c007TerminalWrapperGateRows : List C007TerminalWrapperGateRow := [
 /-- The C007 terminal-wrapper gate table has the five required decision rows. -/
 theorem c007TerminalWrapperGateRows_length :
     c007TerminalWrapperGateRows.length = 5 := by
-  native_decide
+  decide
 
 /-- No terminal global-CFT theorem name is currently available from the audited external project. -/
 theorem c007ExternalTerminalGlobalTheoremNames_empty :

@@ -667,13 +667,13 @@ def meanErgodicExpandedLeafLedgers : List MeanErgodicExpandedLeafLedger := [
 /-- The C008 expansion covers exactly the public leaves `L014` through `L024`. -/
 theorem meanErgodicExpandedLeafLedgers_length :
     meanErgodicExpandedLeafLedgers.length = 11 := by
-  native_decide
+  decide
 
 /-- Every C008 expanded leaf carries an explicit M0387 `<= 100` proof-step budget. -/
 theorem meanErgodicExpandedLeafLedgers_all_budget_le_100 :
     meanErgodicExpandedLeafLedgers.all
       (fun leaf => decide (leaf.maxProofSteps ≤ 100)) = true := by
-  native_decide
+  decide
 
 /--
 Split-only status for `S1-M-246-PUB-08`.

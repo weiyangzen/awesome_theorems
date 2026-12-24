@@ -798,13 +798,13 @@ def yudovichExistencePackageAuditRows : List YudovichExistencePackageAuditRow :=
 /-- The P4 existence package split contains exactly the five expected leaves. -/
 theorem yudovichExistencePackageAuditRows_length :
     yudovichExistencePackageAuditRows.length = 5 := by
-  native_decide
+  decide
 
 /-- Each P4 existence leaf is kept within the M0387 child leaf budget target. -/
 theorem yudovichExistencePackageAuditRows_budgets :
     (yudovichExistencePackageAuditRows.map (fun row => row.localBudgetUpperBound)).all
       (fun n => n ≤ 100) = true := by
-  native_decide
+  decide
 
 /-- Repo-local integration-debt gate record for the P4 existence child surface. -/
 structure P4RepoLocalIntegrationDebtGate where
@@ -917,13 +917,13 @@ def yudovichUniquenessPackageAuditRows : List YudovichUniquenessPackageAuditRow 
 /-- The P5 uniqueness package split contains exactly the five expected leaves. -/
 theorem yudovichUniquenessPackageAuditRows_length :
     yudovichUniquenessPackageAuditRows.length = 5 := by
-  native_decide
+  decide
 
 /-- Each P5 uniqueness leaf is kept within the M0387 child leaf budget target. -/
 theorem yudovichUniquenessPackageAuditRows_budgets :
     (yudovichUniquenessPackageAuditRows.map (fun row => row.localBudgetUpperBound)).all
       (fun n => n ≤ 100) = true := by
-  native_decide
+  decide
 
 /-- Repo-local integration-debt gate record for the P5 uniqueness child surface. -/
 structure P5RepoLocalIntegrationDebtGate where
@@ -1012,13 +1012,13 @@ def biotSavartVariantAuditRows : List BiotSavartVariantAuditRow := [
 /-- The P3 variant split contains exactly the requested three branches. -/
 theorem biotSavartVariantAuditRows_length :
     biotSavartVariantAuditRows.length = 3 := by
-  native_decide
+  decide
 
 /-- Each P3 branch is kept within the M0387 child leaf budget target. -/
 theorem biotSavartVariantAuditRows_budgets :
     (biotSavartVariantAuditRows.map (fun row => row.localBudgetUpperBound)).all
       (fun n => n ≤ 100) = true := by
-  native_decide
+  decide
 
 /-- Repo-local integration-debt gate record for this child surface. -/
 structure P3RepoLocalIntegrationDebtGate where
@@ -1210,7 +1210,7 @@ def externalGitHubCodeSearchAuditRows :
 /-- The P6 external-search audit contains exactly the requested seven terms. -/
 theorem externalGitHubCodeSearchAuditRows_length :
     externalGitHubCodeSearchAuditRows.length = 7 := by
-  native_decide
+  decide
 
 /-- Repo-local integration-debt gate record for the P6 external-search child. -/
 structure P6RepoLocalIntegrationDebtGate where

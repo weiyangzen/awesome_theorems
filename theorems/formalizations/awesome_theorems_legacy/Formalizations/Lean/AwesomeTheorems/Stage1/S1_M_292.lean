@@ -364,7 +364,7 @@ def externalLeanPrimarySourceAuditRows : List ExternalLeanAuditRow := [
 /-- Checked row count for the C007 external Lean 4 source-audit table. -/
 theorem externalLeanPrimarySourceAuditRows_length :
     externalLeanPrimarySourceAuditRows.length = 5 := by
-  native_decide
+  decide
 
 /--
 Repo-local integration-debt gate result for the C007 external audit.

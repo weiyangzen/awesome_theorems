@@ -146,7 +146,7 @@ theorem zmod8_mordell_evenCube_obstruction
     (hD : D ∈ ({2, 3, 5, 6, 7} : Finset (ZMod 8))) :
     Y ^ 2 - D ≠ (X + X) ^ 3 := by
   revert D Y X
-  native_decide
+  decide
 
 /-- Residues `d % 4 = 2` land in the obstructing `ZMod 8` residue set. -/
 theorem zmod8_mordell_obstruction_of_emod_four_eq_two
@@ -156,7 +156,7 @@ theorem zmod8_mordell_obstruction_of_emod_four_eq_two
       (q : ZMod 8) :
       q * 4 + 2 ∈ ({2, 3, 5, 6, 7} : Finset (ZMod 8)) := by
     revert q
-    native_decide
+    decide
   have hdcast : (d : ZMod 8) = ((d / (4 : Int) : ZMod 8) * 4 + 2) := by
     calc
       (d : ZMod 8) = ((d / (4 : Int) * 4 + d % 4 : Int) : ZMod 8) := by
@@ -175,7 +175,7 @@ theorem zmod8_mordell_obstruction_of_emod_four_eq_three
       (q : ZMod 8) :
       q * 4 + 3 ∈ ({2, 3, 5, 6, 7} : Finset (ZMod 8)) := by
     revert q
-    native_decide
+    decide
   have hdcast : (d : ZMod 8) = ((d / (4 : Int) : ZMod 8) * 4 + 3) := by
     calc
       (d : ZMod 8) = ((d / (4 : Int) * 4 + d % 4 : Int) : ZMod 8) := by
@@ -194,7 +194,7 @@ theorem zmod8_mordell_obstruction_of_emod_eight_eq_five
       (q : ZMod 8) :
       q * 8 + 5 ∈ ({2, 3, 5, 6, 7} : Finset (ZMod 8)) := by
     revert q
-    native_decide
+    decide
   have hdcast : (d : ZMod 8) = ((d / (8 : Int) : ZMod 8) * 8 + 5) := by
     calc
       (d : ZMod 8) = ((d / (8 : Int) * 8 + d % 8 : Int) : ZMod 8) := by

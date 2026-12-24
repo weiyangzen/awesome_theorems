@@ -281,7 +281,7 @@ def c003NoCompletedStateRetainsRepoLocalIntegrationDebt : Bool :=
 /-- The C003 blocker ledger has the two local mathlib searches needed for public backfill. -/
 theorem c003TerminalMathlibBlockerRows_length :
     c003TerminalMathlibBlockerRows.length = 2 := by
-  native_decide
+  decide
 
 theorem c003PublicMathlibBlockerReadyForBackfill_eq_true :
     c003PublicMathlibBlockerReadyForBackfill = true :=
@@ -370,7 +370,7 @@ def c004NoCompletedStateRetainsRepoLocalIntegrationDebt : Bool :=
 /-- The C004 DeGiorgi note has one integration-ready external-anchor row. -/
 theorem c004DegiorgiAdjacentAnchorRows_length :
     c004DegiorgiAdjacentAnchorRows.length = 1 := by
-  native_decide
+  decide
 
 theorem c004PublicDegiorgiNoteReadyForBackfill_eq_true :
     c004PublicDegiorgiNoteReadyForBackfill = true :=
@@ -478,7 +478,7 @@ def c005NoCompletedStateRetainsRepoLocalIntegrationDebt : Bool :=
 /-- The C005 route-decision row is integration-ready and unique. -/
 theorem c005RouteDecisionRows_length :
     c005RouteDecisionRows.length = 1 := by
-  native_decide
+  decide
 
 theorem c005SelectedFormalizationRoute_eq_pdeViscosity :
     c005SelectedFormalizationRoute = FormalizationRoute.pdeViscosity :=
@@ -672,7 +672,7 @@ def c006NonDivergenceApiLeaves : List NonDivergenceApiLeafRow := [
 /-- C006 has split the API work into twelve integration-ready leaves. -/
 theorem c006NonDivergenceApiLeaves_length :
     c006NonDivergenceApiLeaves.length = 12 := by
-  native_decide
+  decide
 
 /-- Every C006 leaf is budgeted at or below the M0387 one-hundred-step bound. -/
 def c006AllNonDivergenceApiLeavesWithinBudget : Bool :=
@@ -680,7 +680,7 @@ def c006AllNonDivergenceApiLeavesWithinBudget : Bool :=
 
 theorem c006AllNonDivergenceApiLeavesWithinBudget_eq_true :
     c006AllNonDivergenceApiLeavesWithinBudget = true := by
-  native_decide
+  decide
 
 /-- C006 is ready for a serial public backfill patch. -/
 def c006PublicNonDivergenceApiSplitReadyForBackfill : Bool :=
@@ -943,7 +943,7 @@ def c007KrylovSafonovProofLeaves : List KrylovSafonovProofLeafRow := [
 /-- C007 has split the proof-package work into twenty integration-ready leaves. -/
 theorem c007KrylovSafonovProofLeaves_length :
     c007KrylovSafonovProofLeaves.length = 20 := by
-  native_decide
+  decide
 
 /-- Every C007 proof-package leaf is budgeted at or below the M0387 bound. -/
 def c007AllKrylovSafonovProofLeavesWithinBudget : Bool :=
@@ -951,7 +951,7 @@ def c007AllKrylovSafonovProofLeavesWithinBudget : Bool :=
 
 theorem c007AllKrylovSafonovProofLeavesWithinBudget_eq_true :
     c007AllKrylovSafonovProofLeavesWithinBudget = true := by
-  native_decide
+  decide
 
 /-- C007 is ready for a serial public backfill patch. -/
 def c007PublicProofPackageSplitReadyForBackfill : Bool :=
@@ -1092,12 +1092,12 @@ def c008NoCompletedStateRetainsRepoLocalIntegrationDebt : Bool :=
 /-- C008 has one concrete external source-search row. -/
 theorem c008ExternalLean4SourceSearchRows_length :
     c008ExternalLean4SourceSearchRows.length = 1 := by
-  native_decide
+  decide
 
 /-- C008 records the eight exact requested search terms. -/
 theorem c008ExactSearchTerms_length :
     c008ExactSearchTerms.length = 8 := by
-  native_decide
+  decide
 
 theorem c008BroadGithubCodeSearchRequiresAuthentication_eq_true :
     c008BroadGithubCodeSearchRequiresAuthentication = true :=
@@ -1200,7 +1200,7 @@ def c009NoCompletedStateRetainsRepoLocalIntegrationDebt : Bool :=
 /-- C009 has one integration-gate row. -/
 theorem c009ExternalTerminalIntegrationGateRows_length :
     c009ExternalTerminalIntegrationGateRows.length = 1 := by
-  native_decide
+  decide
 
 theorem c009ExternalTerminalIntegrationDecision_eq_noExactTerminalProofFound :
     c009ExternalTerminalIntegrationDecision =
@@ -1301,7 +1301,7 @@ def c010NoCompletedStateRetainsRepoLocalIntegrationDebt : Bool :=
 /-- C010 has one public-backfill gate row. -/
 theorem c010PublicBackfillGateRows_length :
     c010PublicBackfillGateRows.length = 1 := by
-  native_decide
+  decide
 
 theorem c010TheoremClosureValidated_eq_false :
     c010TheoremClosureValidated = false :=

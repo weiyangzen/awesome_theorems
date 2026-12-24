@@ -949,7 +949,7 @@ def remainingM0387ChildLeaves : List String := [
 /-- The remaining child-leaf ledger is bounded well below the M0387 leaf budget. -/
 theorem remainingM0387ChildLeaves_length_le_100 :
     remainingM0387ChildLeaves.length <= 100 := by
-  native_decide
+  decide
 
 /--
 Independent C008 proof-ledger unit for a remaining terminal leaf.
@@ -1064,25 +1064,25 @@ def terminalProofLeafLedgersL009ToL017 : List TerminalProofLeafLedger := [
 /-- C008 records exactly the nine requested open terminal leaves. -/
 theorem terminalProofLeafLedgersL009ToL017_length :
     terminalProofLeafLedgersL009ToL017.length = 9 := by
-  native_decide
+  decide
 
 /-- Every C008 leaf has an explicit M0387 local budget at or below 100 steps. -/
 theorem terminalProofLeafLedgersL009ToL017_budgets_le_100 :
     terminalProofLeafLedgersL009ToL017.all
       (fun leaf => decide (leaf.localStepBudget <= 100)) = true := by
-  native_decide
+  decide
 
 /-- C008 keeps every split leaf open until its repo-local proof/integration check exists. -/
 theorem terminalProofLeafLedgersL009ToL017_not_checked :
     terminalProofLeafLedgersL009ToL017.all
       (fun leaf => decide (leaf.repoLocalProofChecked = false)) = true := by
-  native_decide
+  decide
 
 /-- C008 does not count these planning ledgers as terminal completion evidence. -/
 theorem terminalProofLeafLedgersL009ToL017_not_completion_evidence :
     terminalProofLeafLedgersL009ToL017.all
       (fun leaf => decide (leaf.countsAsTerminalCompletionEvidence = false)) = true := by
-  native_decide
+  decide
 
 /-- Gate for the C008 split of unchecked leaves `L009` through `L017`. -/
 structure TerminalLeafSplitGate where

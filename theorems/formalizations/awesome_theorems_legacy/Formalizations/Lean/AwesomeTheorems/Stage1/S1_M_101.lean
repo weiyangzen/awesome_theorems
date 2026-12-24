@@ -454,12 +454,12 @@ def torExpandedProofLeaves : List TorExpandedProofLeaf :=
 /-- Every expanded Tor proof leaf is explicitly budgeted at `<= 100` steps. -/
 theorem torExpandedProofLeaves_all_budget_le_100 :
     torExpandedProofLeaves.all (fun leaf => leaf.localBudgetSteps <= 100) = true := by
-  native_decide
+  decide
 
 /-- The expansion preserves the five requested parent leaves `M0008-L017` through `M0008-L021`. -/
 theorem torExpandedProofLeaves_parent_count :
     torExpandedProofLeaves.length = 20 := by
-  native_decide
+  decide
 
 /-- This split is complete as a ledger, while the terminal Tor proof remains open. -/
 def torExpandedProofLeavesSplitStatus : String :=

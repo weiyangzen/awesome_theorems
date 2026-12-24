@@ -305,7 +305,7 @@ def c001RepoLocalDebtGate : String :=
 /-- C001 records formalization debt, not completed-state repo-local integration debt. -/
 theorem c001_not_completed_with_repo_local_integration_debt :
     c001RepoLocalDebtGate ≠ "repo_local_integration_debt" := by
-  native_decide
+  simp [c001RepoLocalDebtGate]
 
 #check c001CheckedLeafNames
 #check c001ChildTaskDiagnosis
@@ -407,17 +407,17 @@ def c002RepoLocalIntegrationDebtRetainedInCompletedState : Bool :=
 /-- The positive-anchor list has the expected checked audit cardinality. -/
 theorem c002PositiveAnchorNames_length :
     c002PositiveAnchorNames.length = 22 := by
-  native_decide
+  rfl
 
 /-- The C002 audit gate keeps THM-M-1400 open. -/
 theorem c002CompletionClaimAllowed_eq_false :
     c002CompletionClaimAllowed = false := by
-  native_decide
+  rfl
 
 /-- C002 does not leave a completed theorem with repo-local integration debt. -/
 theorem c002RepoLocalIntegrationDebtRetainedInCompletedState_eq_false :
     c002RepoLocalIntegrationDebtRetainedInCompletedState = false := by
-  native_decide
+  rfl
 
 #check c002_omegaSet_eq_omegaLimit
 #check c002_flow_orbit_eq_range
@@ -473,17 +473,17 @@ theorem c003_coreHypotheses_iff (D : PoincareBendixsonData) :
 /-- The C003 checked leaf ledger has the expected cardinality. -/
 theorem c003CheckedLeafNames_length :
     c003CheckedLeafNames.length = 3 := by
-  native_decide
+  rfl
 
 /-- C003 does not permit a terminal theorem completion claim. -/
 theorem c003CompletionClaimAllowed_eq_false :
     c003CompletionClaimAllowed = false := by
-  native_decide
+  rfl
 
 /-- C003 does not leave completed-state repo-local integration debt. -/
 theorem c003RepoLocalIntegrationDebtRetainedInCompletedState_eq_false :
     c003RepoLocalIntegrationDebtRetainedInCompletedState = false := by
-  native_decide
+  rfl
 
 #check vectorField_contDiff
 #check flow_solves_vectorField
@@ -552,17 +552,17 @@ def c004RepoLocalIntegrationDebtRetainedInCompletedState : Bool :=
 /-- The C004 checked leaf ledger has the expected cardinality. -/
 theorem c004CheckedLeafNames_length :
     c004CheckedLeafNames.length = 2 := by
-  native_decide
+  rfl
 
 /-- C004 does not permit a terminal theorem completion claim. -/
 theorem c004CompletionClaimAllowed_eq_false :
     c004CompletionClaimAllowed = false := by
-  native_decide
+  rfl
 
 /-- C004 does not leave completed-state repo-local integration debt. -/
 theorem c004RepoLocalIntegrationDebtRetainedInCompletedState_eq_false :
     c004RepoLocalIntegrationDebtRetainedInCompletedState = false := by
-  native_decide
+  rfl
 
 #check c004_trappingRegion_nonempty_of_omegaSet
 #check c004_trappingRegion_nonempty_of_compact_absorbing_closure
@@ -726,22 +726,22 @@ theorem c005_flow_image_eq_preimage_reverse
 /-- The C005 theorem-tree split has the expected six leaves. -/
 theorem c005PlanarProofLeaves_length :
     c005PlanarProofLeaves.length = 6 := by
-  native_decide
+  rfl
 
 /-- The C005 leaf budget gate is checked locally. -/
 theorem c005AllLeafBudgetsWithinM0387Limit_eq_true :
     c005AllLeafBudgetsWithinM0387Limit = true := by
-  native_decide
+  rfl
 
 /-- C005 does not permit a terminal theorem completion claim. -/
 theorem c005CompletionClaimAllowed_eq_false :
     c005CompletionClaimAllowed = false := by
-  native_decide
+  rfl
 
 /-- C005 does not leave completed-state repo-local integration debt. -/
 theorem c005RepoLocalIntegrationDebtRetainedInCompletedState_eq_false :
     c005RepoLocalIntegrationDebtRetainedInCompletedState = false := by
-  native_decide
+  rfl
 
 #check C005NoCrossingCore
 #check C005TransverseSectionDatum
@@ -913,22 +913,22 @@ theorem c006_noEquilibriumOmegaCase_iff (D : PoincareBendixsonData) :
 /-- The PB.P6 theorem-tree split has the expected six leaves. -/
 theorem c006NoEquilibriumProofLeaves_length :
     c006NoEquilibriumProofLeaves.length = 6 := by
-  native_decide
+  rfl
 
 /-- The C006 leaf budget gate is checked locally. -/
 theorem c006AllLeafBudgetsWithinM0387Limit_eq_true :
     c006AllLeafBudgetsWithinM0387Limit = true := by
-  native_decide
+  rfl
 
 /-- C006 does not permit a terminal theorem completion claim. -/
 theorem c006CompletionClaimAllowed_eq_false :
     c006CompletionClaimAllowed = false := by
-  native_decide
+  rfl
 
 /-- C006 does not leave completed-state repo-local integration debt. -/
 theorem c006RepoLocalIntegrationDebtRetainedInCompletedState_eq_false :
     c006RepoLocalIntegrationDebtRetainedInCompletedState = false := by
-  native_decide
+  rfl
 
 #check C006NoEquilibriumOmegaCase
 #check C006NoEquilibriumPeriodicOrbitTarget
@@ -1029,22 +1029,22 @@ def c007RepoLocalIntegrationDebtRetainedInCompletedState : Bool :=
 /-- The C007 audit rows include mathlib, repository search, and AFP near-miss checks. -/
 theorem c007ExternalAuditEntries_length :
     c007ExternalAuditEntries.length = 3 := by
-  native_decide
+  rfl
 
 /-- The C007 external Lean 4 audit found no terminal proof to pin. -/
 theorem c007ExternalLean4TerminalProofFound_eq_false :
     c007ExternalLean4TerminalProofFound = false := by
-  native_decide
+  rfl
 
 /-- C007 does not permit a terminal theorem completion claim. -/
 theorem c007CompletionClaimAllowed_eq_false :
     c007CompletionClaimAllowed = false := by
-  native_decide
+  rfl
 
 /-- C007 does not leave completed-state repo-local integration debt. -/
 theorem c007RepoLocalIntegrationDebtRetainedInCompletedState_eq_false :
     c007RepoLocalIntegrationDebtRetainedInCompletedState = false := by
-  native_decide
+  rfl
 
 #check C007ExternalAuditEntry
 #check c007ExternalAuditDate

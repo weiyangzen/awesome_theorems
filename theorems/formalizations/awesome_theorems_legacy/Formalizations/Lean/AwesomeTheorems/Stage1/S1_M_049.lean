@@ -383,7 +383,7 @@ def modularityApiAuditTargets : List ModularityApiAuditTarget := [
 /-- The current API audit target list has exactly the six public backfill targets. -/
 theorem modularityApiAuditTargets_length :
     modularityApiAuditTargets.length = 6 := by
-  native_decide
+  decide
 
 /-- One checked planning row for the stronger-statement API audit. -/
 structure ModularityApiAuditRow where
@@ -426,7 +426,7 @@ def modularityApiAuditRows : List ModularityApiAuditRow := [
 /-- The stronger-statement API audit has one planning row for each target. -/
 theorem modularityApiAuditRows_length :
     modularityApiAuditRows.length = modularityApiAuditTargets.length := by
-  native_decide
+  decide
 
 end S1_M_049
 end Stage1

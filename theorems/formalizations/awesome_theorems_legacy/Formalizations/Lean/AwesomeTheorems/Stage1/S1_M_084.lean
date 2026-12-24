@@ -1172,12 +1172,12 @@ theorem pub08UncheckedLeafBudgetLedger_length :
 /-- Every PUB-08 row proposes a local budget of at most 100 steps. -/
 theorem pub08UncheckedLeafBudgetLedger_withinM0387Budget :
     pub08UncheckedLeafBudgetLedger.all Pub08LeafBudgetLedgerRow.withinM0387BudgetBool = true := by
-  native_decide
+  decide
 
 /-- PUB-08 rows are all explicitly non-completion evidence. -/
 theorem pub08UncheckedLeafBudgetLedger_notCompletionEvidence :
     pub08UncheckedLeafBudgetLedger.all Pub08LeafBudgetLedgerRow.notCompletionEvidenceBool = true := by
-  native_decide
+  decide
 
 /- PUB-08 keeps the parent open; it is a ledger expansion, not theorem closure. -/
 def pub08CompletionClaimAllowed : Bool := false

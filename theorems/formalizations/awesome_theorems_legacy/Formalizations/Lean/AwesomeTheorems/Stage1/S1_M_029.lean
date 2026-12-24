@@ -875,12 +875,12 @@ def allFinalLeafBudgetsWithinM0387Limit : Bool :=
 /-- Checked audit: the current final theorem tree has exactly twenty-nine leaf rows. -/
 theorem finalTheoremTreeLeafLedger_count :
     finalTheoremTreeLeafLedgers.length = 29 := by
-  native_decide
+  decide
 
 /-- Checked audit: every current leaf row is budgeted at or below one hundred steps. -/
 theorem allFinalLeafBudgetsWithinM0387Limit_eq_true :
     allFinalLeafBudgetsWithinM0387Limit = true := by
-  native_decide
+  decide
 
 end ProofBudgetLeafLedgers
 
@@ -1008,7 +1008,7 @@ def publicProofFlowMergeGate : String :=
 /-- Checked audit: the proof-flow expansion currently covers all ten package rows. -/
 theorem proofFlowExpansionRows_count :
     proofFlowExpansionRows.length = 10 := by
-  native_decide
+  decide
 
 end HumanReadableProofFlow
 

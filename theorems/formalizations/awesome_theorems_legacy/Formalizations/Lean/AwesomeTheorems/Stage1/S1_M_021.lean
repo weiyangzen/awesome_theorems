@@ -895,7 +895,7 @@ theorem theoremTreeBudgetC007_leafCount_eq :
 /-- The C007 expansion has fewer than or equal to 100 theorem-tree leaves. -/
 theorem theoremTreeBudgetC007_leafCount_le_100 :
     theoremTreeBudgetC007LeafCount ≤ 100 := by
-  native_decide
+  decide
 
 /-- Gate record for changing C007 or parent public completion state. -/
 structure TheoremTreeBudgetCompletionStatus where

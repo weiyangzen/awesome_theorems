@@ -565,7 +565,7 @@ def mathlibAnchorAudit : List MathlibAnchorAuditEntry := [
 /-- Every requested mathlib anchor has a repo-local imported declaration anchor. -/
 theorem mathlibAnchorAudit_no_repoLocalIntegrationDebt :
     mathlibAnchorAudit.all (fun entry => entry.closedRepoLocalAnchor) = true := by
-  native_decide
+  decide
 
 /-! ## Path-regularity boundary for `S1-M-233-path-regularity`. -/
 
@@ -640,7 +640,7 @@ def pathRegularityApiBlockers : List PathRegularityApiBlockerEntry := [
 /-- Every path-regularity blocker is required for the selected cadlag target. -/
 theorem pathRegularityApiBlockers_all_required :
     pathRegularityApiBlockers.all (fun entry => entry.requiredForSelectedTarget) = true := by
-  native_decide
+  decide
 
 /--
 No path-regularity blocker is marked completed without a repo-local anchor.
@@ -652,7 +652,7 @@ anchor-only evidence.
 theorem pathRegularityApiBlockers_no_completed_repoLocalIntegrationDebt :
     pathRegularityApiBlockers.all
       (fun entry => !entry.completionClaim || entry.repoLocalAnchorImported) = true := by
-  native_decide
+  decide
 
 /-! ## Construction-route decision for `S1-M-233-construction-route`. -/
 
@@ -740,7 +740,7 @@ as completion in this checked artifact.
 theorem constructionRouteAlternatives_no_completed_repoLocalIntegrationDebt :
     constructionRouteAlternatives.all
       (fun entry => !entry.completionClaim || entry.closedRepoLocalAnchor) = true := by
-  native_decide
+  decide
 
 /-! ## External-anchor audit for `S1-M-233-external-audit`. -/
 
@@ -851,7 +851,7 @@ def externalLeanAudit : List ExternalLeanAuditEntry := [
 /-- This audit found no terminal external Feller-process theorem. -/
 theorem externalLeanAudit_no_terminalFellerProofFound :
     externalLeanAudit.all (fun entry => !entry.terminalFellerProofFound) = true := by
-  native_decide
+  decide
 
 /--
 No external-audit row is marked completed without a repo-local imported anchor.
@@ -862,7 +862,7 @@ claim because they do not prove the continuous-time Feller-process theorem.
 theorem externalLeanAudit_no_completed_repoLocalIntegrationDebt :
     externalLeanAudit.all
       (fun entry => !entry.completionClaim || entry.repoLocalAnchorImported) = true := by
-  native_decide
+  decide
 
 /-! ## Leaf-budget ledger for `S1-M-233-leaf-ledger`. -/
 
@@ -974,17 +974,17 @@ def leafBudgetLedgerIds : List String :=
 /-- The ledger preserves exactly the 38 parent leaf ids. -/
 theorem leafBudgetLedger_length :
     leafBudgetLedger.length = 38 := by
-  native_decide
+  decide
 
 /-- All preserved leaves remain unchecked; no child completion claim is made. -/
 theorem leafBudgetLedger_all_unchecked :
     leafBudgetLedger.all (fun entry => !entry.checked) = true := by
-  native_decide
+  decide
 
 /-- Every preserved leaf is explicitly bounded by the M0387 `<= 100` target. -/
 theorem leafBudgetLedger_all_budget_le_100 :
     leafBudgetLedger.all (fun entry => entry.proofBudgetBound ≤ 100) = true := by
-  native_decide
+  decide
 
 /-! ## Completion gate for `S1-M-233-completion-gate`. -/
 
@@ -1027,7 +1027,7 @@ def completionGateMayClose : Bool :=
 /-- C009 keeps the Stage1 checkbox open in this artifact. -/
 theorem completionGate_mustStayOpen :
     completionGateMayClose = false := by
-  native_decide
+  decide
 
 /-! ## Audit probes retained in the checked file. -/
 

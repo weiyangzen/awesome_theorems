@@ -311,7 +311,7 @@ def c006ShimuraUncheckedParentSplit : List C006ShimuraParentRow := [
 /-- The C006 parent split covers exactly the original eight unchecked leaves. -/
 theorem c006ShimuraUncheckedParentSplit_length :
     c006ShimuraUncheckedParentSplit.length = 8 := by
-  native_decide
+  decide
 
 /-- One concrete future child leaf in the C006 local `<=100` ledger. -/
 structure C006ShimuraChildLeafRow where
@@ -625,61 +625,61 @@ def c006ShimuraChildLeafLedger : List C006ShimuraChildLeafRow := [
 /-- The C006 split records thirty-two concrete future child leaves. -/
 theorem c006ShimuraChildLeafLedger_length :
     c006ShimuraChildLeafLedger.length = 32 := by
-  native_decide
+  decide
 
 /-- Every C006 future child leaf is budgeted at most 100 local proof steps. -/
 theorem c006ShimuraChildLeafLedger_budget_le_100 :
     (c006ShimuraChildLeafLedger.map (fun row => row.budgetLimit)).all
       (fun n => decide (n <= 100)) = true := by
-  native_decide
+  decide
 
 /-- The half-integral source-object parent leaf has four child leaves. -/
 theorem c006ShimuraU01ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U01")).length = 4 := by
-  native_decide
+  decide
 
 /-- The metaplectic slash-action parent leaf has four child leaves. -/
 theorem c006ShimuraU02ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U02")).length = 4 := by
-  native_decide
+  decide
 
 /-- The Kohnen plus-space parent leaf has three child leaves. -/
 theorem c006ShimuraU03ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U03")).length = 3 := by
-  native_decide
+  decide
 
 /-- The Hecke API parent leaf has four child leaves. -/
 theorem c006ShimuraU04ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U04")).length = 4 := by
-  native_decide
+  decide
 
 /-- The coefficient-formula parent leaf has four child leaves. -/
 theorem c006ShimuraU05ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U05")).length = 4 := by
-  native_decide
+  decide
 
 /-- The L-function compatibility parent leaf has four child leaves. -/
 theorem c006ShimuraU06ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U06")).length = 4 := by
-  native_decide
+  decide
 
 /-- The bridge-theorem parent leaf has five child leaves. -/
 theorem c006ShimuraU07ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U07")).length = 5 := by
-  native_decide
+  decide
 
 /-- The repo-local gate parent leaf has four child leaves. -/
 theorem c006ShimuraU08ChildCount :
     (c006ShimuraChildLeafLedger.filter
       (fun row => row.parentId == "S1-M-085.U08")).length = 4 := by
-  native_decide
+  decide
 
 /--
 C006 repo-local completion gate.

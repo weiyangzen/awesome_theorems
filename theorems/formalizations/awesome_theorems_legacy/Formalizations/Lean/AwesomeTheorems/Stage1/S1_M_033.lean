@@ -414,7 +414,7 @@ def terminalChowConstructionLeaves : List TerminalChowConstructionLeaf :=
 count budget. -/
 theorem terminalChowConstructionLeaves_count_le_100 :
     terminalChowConstructionLeaves.length <= 100 := by
-  native_decide
+  decide
 
 /-- This child provides the split, not a completed terminal proof. -/
 def terminalChowConstructionSplitStatus : String :=

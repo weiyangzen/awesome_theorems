@@ -226,7 +226,7 @@ def public002FiniteTensorProductAnchorNames : List String := [
 /-- The public-002 finite tensor-product anchor audit contains exactly six names. -/
 theorem public002FiniteTensorProductAnchorNames_length :
     public002FiniteTensorProductAnchorNames.length = 6 := by
-  native_decide
+  decide
 
 /-- The public-002 audit records the pinned mathlib commit used by this project. -/
 theorem pinnedMathlibRevision_value :
@@ -282,7 +282,7 @@ def theoremTreePackages : List String := [
 /-- Checked package count for the public theorem-tree split. -/
 theorem theoremTreePackages_length :
     theoremTreePackages.length = 7 := by
-  native_decide
+  decide
 
 /-- M0387 package-status ledger: only finite tensor substrate is locally checked. -/
 def theoremTreePackageRows : List TheoremTreePackageRow := [
@@ -333,7 +333,7 @@ def theoremTreePackageRows : List TheoremTreePackageRow := [
 /-- The package-status ledger is aligned with the public package-name list. -/
 theorem theoremTreePackageRows_names :
     theoremTreePackageRows.map (fun row => row.packageName) = theoremTreePackages := by
-  native_decide
+  decide
 
 /-- C005 package row with the public theorem-tree contract for each package. -/
 structure C005TheoremTreePackage where
@@ -422,12 +422,12 @@ def c005TheoremTreePackageRows : List C005TheoremTreePackage := [
 /-- The C005 theorem-tree split records exactly the seven requested packages. -/
 theorem c005TheoremTreePackageRows_length :
     c005TheoremTreePackageRows.length = 7 := by
-  native_decide
+  decide
 
 /-- The C005 theorem-tree split uses exactly the public package-name list. -/
 theorem c005TheoremTreePackageRows_names :
     c005TheoremTreePackageRows.map (fun row => row.packageName) = theoremTreePackages := by
-  native_decide
+  decide
 
 /-- Boolean M0387 future-leaf budget gate for the C005 package rows. -/
 def c005TheoremTreePackageRowsWithinBudget : Bool :=
@@ -436,7 +436,7 @@ def c005TheoremTreePackageRowsWithinBudget : Bool :=
 /-- Every C005 theorem-tree package row keeps its future local leaf budget at `<= 100`. -/
 theorem c005TheoremTreePackageRows_budget_gate :
     c005TheoremTreePackageRowsWithinBudget = true := by
-  native_decide
+  decide
 
 /--
 C005 non-completion gate: this package split is integration-ready metadata and
@@ -462,7 +462,7 @@ def public003OnlyFiniteTensorSubstrateMarkedLocalWrapper : Bool :=
 /-- Checked public-003 gate for the finite tensor-product substrate status. -/
 theorem public003OnlyFiniteTensorSubstrateMarkedLocalWrapper_gate :
     public003OnlyFiniteTensorSubstrateMarkedLocalWrapper = true := by
-  native_decide
+  decide
 
 /--
 Public-004 status gate: the full Grothendieck nuclear topological
@@ -485,7 +485,7 @@ def public004TerminalFormalizationBlockers : List String := [
 /-- Public-004 records exactly the three terminal blockers required by scope. -/
 theorem public004TerminalFormalizationBlockers_length :
     public004TerminalFormalizationBlockers.length = 3 := by
-  native_decide
+  decide
 
 /--
 Checked public-004 gate: the terminal theorem remains under
@@ -502,7 +502,7 @@ pinned/imported/checked.
 -/
 theorem public004TerminalRemainsFormalizationDebt_gate :
     public004TerminalRemainsFormalizationDebt = true := by
-  native_decide
+  decide
 
 /-- One unchecked public leaf for the future terminal Grothendieck-duality proof. -/
 structure UncheckedPublicLeaf where
@@ -572,7 +572,7 @@ def uncheckedPublicLeaves : List UncheckedPublicLeaf := [
 /-- Checked count for the public unchecked-leaf split. -/
 theorem uncheckedPublicLeaves_length :
     uncheckedPublicLeaves.length = 7 := by
-  native_decide
+  decide
 
 /-- Boolean M0387 budget gate for the current unchecked public leaves. -/
 def uncheckedPublicLeavesWithinM0387Budget : Bool :=
@@ -581,7 +581,7 @@ def uncheckedPublicLeavesWithinM0387Budget : Bool :=
 /-- Every currently listed public leaf is budgeted at `<= 100` future steps. -/
 theorem uncheckedPublicLeaves_budget_gate :
     uncheckedPublicLeavesWithinM0387Budget = true := by
-  native_decide
+  decide
 
 /-- Canonical public-006 unchecked leaf names, in integration order. -/
 def public006UncheckedPublicLeafNames : List String := [
@@ -598,7 +598,7 @@ def public006UncheckedPublicLeafNames : List String := [
 theorem public006UncheckedPublicLeafNames_eq :
     uncheckedPublicLeaves.map (fun leaf => leaf.leafName) =
       public006UncheckedPublicLeafNames := by
-  native_decide
+  decide
 
 /-- Boolean debt-class gate for the public-006 unchecked leaves. -/
 def public006LeavesAllFormalizationDebt : Bool :=
@@ -607,7 +607,7 @@ def public006LeavesAllFormalizationDebt : Bool :=
 /-- Every public-006 unchecked leaf remains formalization debt, not completion evidence. -/
 theorem public006LeavesAllFormalizationDebt_gate :
     public006LeavesAllFormalizationDebt = true := by
-  native_decide
+  decide
 
 /--
 Public-006 non-completion gate: adding these unchecked leaves does not close
@@ -667,7 +667,7 @@ def public007FutureExternalProofActions : List String := [
 /-- Public-007 records exactly four future external-proof integration actions. -/
 theorem public007FutureExternalProofActions_length :
     public007FutureExternalProofActions.length = 4 := by
-  native_decide
+  decide
 
 /--
 Checked public-007 open-state gate: this artifact does not count anchor-only
@@ -687,7 +687,7 @@ completed state with repo-local integration debt is introduced.
 -/
 theorem public007OpenStateDoesNotRetainRepoLocalIntegrationDebt_gate :
     public007OpenStateDoesNotRetainRepoLocalIntegrationDebt = true := by
-  native_decide
+  decide
 
 /--
 M0387 repo-local integration-debt gate for this artifact.

@@ -281,12 +281,12 @@ def externalLeanAuditFindings : List ExternalLeanAuditFinding := [
 /-- The external-audit search term list records exactly the seven requested terms. -/
 theorem externalLeanAuditSearchTerms_length :
     externalLeanAuditSearchTerms.length = 7 := by
-  native_decide
+  decide
 
 /-- The external-audit finding table records the checked local rows for this child. -/
 theorem externalLeanAuditFindings_length :
     externalLeanAuditFindings.length = 3 := by
-  native_decide
+  decide
 
 /--
 Machine-status labels relevant to the M0387 repo-local integration gate.
@@ -519,13 +519,13 @@ def missingFormalApiBranches : List MissingFormalApiBranch := [
 /-- The missing-API split records exactly the requested seven branches. -/
 theorem missingFormalApiBranches_length :
     missingFormalApiBranches.length = 7 := by
-  native_decide
+  decide
 
 /-- The terminal high-dimensional Poincare branch is explicitly present. -/
 theorem terminalHighDimensionalPoincare_mem_missingFormalApiBranches :
     ∃ branch ∈ missingFormalApiBranches,
       branch.area = MissingFormalApiArea.terminalHighDimensionalPoincare := by
-  native_decide
+  decide
 
 end S1_M_117
 end Stage1

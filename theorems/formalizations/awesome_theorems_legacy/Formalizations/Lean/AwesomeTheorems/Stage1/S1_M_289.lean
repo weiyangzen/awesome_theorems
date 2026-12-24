@@ -432,18 +432,18 @@ def finiteSecondMomentProofTaskCodes : List String :=
 theorem finiteSecondMomentProofTaskCodes_eq :
     finiteSecondMomentProofTaskCodes =
       ["ER-L008", "ER-L009", "ER-L010", "ER-L011"] := by
-  native_decide
+  decide
 
 /-- The C004 proof-task split has exactly four rows. -/
 theorem finiteSecondMomentProofTasks_length :
     finiteSecondMomentProofTasks.length = 4 := by
-  native_decide
+  decide
 
 /-- Every C004 row is explicitly budgeted at the M0387 `<= 100` threshold. -/
 theorem finiteSecondMomentProofTasks_all_le_100 :
     finiteSecondMomentProofTasks.all
       (fun row => row.budgetStepLimit ≤ finiteSecondMomentLeafBudgetLimit) = true := by
-  native_decide
+  decide
 
 #check eventCount
 #check eventCount_zero
@@ -661,18 +661,18 @@ def denominatorBridgeProofTaskCodes : List String :=
 theorem denominatorBridgeProofTaskCodes_eq :
     denominatorBridgeProofTaskCodes =
       ["ER-L012", "ER-L013", "ER-L014", "ER-L015"] := by
-  native_decide
+  decide
 
 /-- The C005 denominator/bridge split has exactly four rows. -/
 theorem denominatorBridgeProofTasks_length :
     denominatorBridgeProofTasks.length = 4 := by
-  native_decide
+  decide
 
 /-- Every C005 row is explicitly budgeted at the M0387 `<= 100` threshold. -/
 theorem denominatorBridgeProofTasks_all_le_100 :
     denominatorBridgeProofTasks.all
       (fun row => row.budgetStepLimit ≤ denominatorBridgeLeafBudgetLimit) = true := by
-  native_decide
+  decide
 
 #check partialEventMassENNReal
 #check pairwiseEventMassENNReal
@@ -834,7 +834,7 @@ def externalLeanTerminalProofBodiesFound : List String := []
 /-- C006 records exactly six external-search probes. -/
 theorem externalLeanProofSearchProbes_length :
     externalLeanProofSearchProbes.length = 6 := by
-  native_decide
+  decide
 
 /-- No terminal external proof body was available for pin/import/check. -/
 theorem externalLeanTerminalProofBodiesFound_eq_nil :

@@ -299,7 +299,7 @@ def absentTerminalAnchorAuditRows : List AbsentTerminalAnchorAuditRow := [
 /-- The absent terminal-anchor audit records the four requested search families. -/
 theorem absentTerminalAnchorAuditRows_length :
     absentTerminalAnchorAuditRows.length = 4 := by
-  native_decide
+  decide
 
 /--
 M0387 gate for the absent-terminal-anchor child: this negative mathlib audit
@@ -383,7 +383,7 @@ def externalLean4AuditRows : List ExternalLean4AuditRow := [
 /-- The fallback external source-audit table currently records two adjacent rows. -/
 theorem externalLean4AuditRows_length :
     externalLean4AuditRows.length = 2 := by
-  native_decide
+  decide
 
 /--
 M0387 gate for the external audit child.
@@ -520,7 +520,7 @@ def theoremTreeLeaves : List TheoremTreeLeaf := [
 
 /-- The public theorem-tree merge inventory has the requested 36 leaves. -/
 theorem theoremTreeLeaves_length : theoremTreeLeaves.length = 36 := by
-  native_decide
+  decide
 
 /-- Leaves still open after the repo-local statement-shape and audit work. -/
 def theoremTreeUncheckedLeafIds : List String := [
@@ -546,7 +546,7 @@ def theoremTreeUncheckedLeafIds : List String := [
 
 /-- The unchecked portion of the public theorem tree has the requested 18 leaves. -/
 theorem theoremTreeUncheckedLeafIds_length : theoremTreeUncheckedLeafIds.length = 18 := by
-  native_decide
+  decide
 
 /-! ## Audit probes retained in the checked file. -/
 

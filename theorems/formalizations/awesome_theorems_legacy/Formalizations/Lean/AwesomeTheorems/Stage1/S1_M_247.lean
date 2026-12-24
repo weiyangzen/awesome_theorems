@@ -1190,7 +1190,7 @@ def externalBirkhoffProofLeafCount : Nat :=
 /-- The external proof graph has been split into fewer than one hundred local leaves. -/
 theorem externalBirkhoffProofLeafCount_le_100 :
     externalBirkhoffProofLeafCount ≤ 100 := by
-  native_decide
+  decide
 
 /-- Boolean audit that every listed leaf has local proof budget at most one hundred steps. -/
 def externalBirkhoffProofLeafBudgetsWithinLimit : Bool :=
@@ -1200,7 +1200,7 @@ def externalBirkhoffProofLeafBudgetsWithinLimit : Bool :=
 /-- Checked audit: every listed external proof leaf has a `<=100` local proof budget. -/
 theorem externalBirkhoffProofLeafBudgetsWithinLimit_eq_true :
     externalBirkhoffProofLeafBudgetsWithinLimit = true := by
-  native_decide
+  decide
 
 /-- Machine-readable warning: the leaf ledger alone does not complete the theorem. -/
 def externalBirkhoffProofLeafLedgerClosesTheorem : Bool :=

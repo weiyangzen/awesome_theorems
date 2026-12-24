@@ -533,13 +533,13 @@ def c004DynkinPackageLeafBudgets : List DynkinPackageLeafBudget := [
 /-- The C004 package split contains exactly the five requested independent leaves. -/
 theorem c004DynkinPackageLeafBudgets_length :
     c004DynkinPackageLeafBudgets.length = 5 := by
-  native_decide
+  decide
 
 /-- Every C004 local leaf is explicitly budgeted at the M0387 `<= 100` threshold. -/
 theorem c004DynkinPackageLeafBudgets_all_le_100 :
     c004DynkinPackageLeafBudgets.all
       (fun row => row.budgetStepLimit ≤ c004LeafBudgetLimit) = true := by
-  native_decide
+  decide
 
 /-- The normalized hypotheses expose the C004 initial-kernel package. -/
 theorem hypotheses_initialKernel
@@ -684,13 +684,13 @@ def c005ChapmanKolmogorovLeafBudgets : List C005ChapmanKolmogorovLeafBudget := [
 /-- The C005 substrate ledger has exactly the three intended theorem-tree rows. -/
 theorem c005ChapmanKolmogorovLeafBudgets_length :
     c005ChapmanKolmogorovLeafBudgets.length = 3 := by
-  native_decide
+  decide
 
 /-- Every C005 row is explicitly budgeted at the M0387 `<= 100` threshold. -/
 theorem c005ChapmanKolmogorovLeafBudgets_all_le_100 :
     c005ChapmanKolmogorovLeafBudgets.all
       (fun row => row.budgetStepLimit ≤ c005LeafBudgetLimit) = true := by
-  native_decide
+  decide
 
 /--
 C005 checked substrate theorem: mathlib's integral Chapman-Kolmogorov identity

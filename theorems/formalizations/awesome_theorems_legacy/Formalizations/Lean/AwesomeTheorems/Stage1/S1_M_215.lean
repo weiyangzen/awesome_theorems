@@ -599,7 +599,7 @@ def nuclearSpaceApiBlockers : List String := [
 /-- The nuclear-space API blocker list is intentionally explicit and nonempty. -/
 theorem nuclearSpaceApiBlockers_length :
     nuclearSpaceApiBlockers.length = 5 := by
-  native_decide
+  decide
 
 /--
 C006 proof-tree split from nuclear decomposition to finite-rank approximation.
@@ -636,12 +636,12 @@ def nuclearToFiniteRankLeafBudgetC006 : List String := [
 /-- The C006 proof tree has eight package nodes. -/
 theorem nuclearToFiniteRankProofTreeC006_length :
     nuclearToFiniteRankProofTreeC006.length = 8 := by
-  native_decide
+  decide
 
 /-- The C006 leaf-budget ledger has nine leaves. -/
 theorem nuclearToFiniteRankLeafBudgetC006_length :
     nuclearToFiniteRankLeafBudgetC006.length = 9 := by
-  native_decide
+  decide
 
 /--
 Public Lean 4 source audit for the C005 external-anchor pass.
@@ -661,7 +661,7 @@ def externalLeanAuditSourcesC005 : List String := [
 /-- The C005 external audit found six distinct source/status records. -/
 theorem externalLeanAuditSourcesC005_length :
     externalLeanAuditSourcesC005.length = 6 := by
-  native_decide
+  decide
 
 /--
 C005 integration blocker for any future public Lean 4 proof evidence.
@@ -702,7 +702,7 @@ def publicBackfillProposalC007 : List String := [
 /-- The C007 public backfill proposal has one line for each public surface. -/
 theorem publicBackfillProposalC007_length :
     publicBackfillProposalC007.length = 3 := by
-  native_decide
+  decide
 
 /-- C005 gate: the external-anchor audit is nonempty but records no completion claim. -/
 def externalAuditC005NoCompletionClaim : Bool :=
