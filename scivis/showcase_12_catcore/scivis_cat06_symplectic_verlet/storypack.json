@@ -1,0 +1,44 @@
+{
+  "schema_version": "x4s.scivis_storypack.v1",
+  "story_id": "scivis_cat06_symplectic_verlet",
+  "l3_uid": 612,
+  "catcore_iso_id": "CAT-COMP-06",
+  "lean4_theorem": "AI4Math.CatCompression.symplectic_verlet_unit_jacobian",
+  "title_zh": "为什么模拟行星亿年不漂移？辛几何与相空间面积守恒",
+  "title_en": "Symplectic Verlet <-> Liouville Phase-Space Volume Conservation",
+  "intuition_hook": "用普通欧拉法算地球公转很快就会甩出太阳系，换一行辛积分代码却能稳跑十亿年？",
+  "misconception_flip": "辛积分器精确保持雅可比行列式 det(J) = 1，守住的是哈密顿流的相空间面积而非单步截断误差。",
+  "visual_beats": [
+    {
+      "beat": 1,
+      "sec": 4.0,
+      "visual": "euler_spiral_out",
+      "formula": "det(J_euler) = 1 + dt^2 > 1",
+      "caption_zh": "显式欧拉法每步悄悄放大相空间面积，能量必然爆炸"
+    },
+    {
+      "beat": 2,
+      "sec": 5.0,
+      "visual": "verlet_shear",
+      "formula": "det(J_verlet) = 1",
+      "caption_zh": "Verlet 蛙跳把演化拆成剪切映射，面积严格保 1"
+    },
+    {
+      "beat": 3,
+      "sec": 4.0,
+      "visual": "kepler_ellipse",
+      "formula": "M = E - e sin(E)",
+      "caption_zh": "行星轨道、分子动力学与生态捕食环共享同一条辛几何不变量"
+    }
+  ],
+  "render_targets": [
+    "manim",
+    "svg_fastmd",
+    "storyn_v8"
+  ],
+  "source_public_refs": [
+    "tree/x4s_science_tree_v2.json",
+    "catcore/cat_witnesses/AI4Math/CatCompression.lean",
+    "algorithms/Bridge_MVPs/BRG_EARTH_01_kepler_equation_newton/BRG_EARTH_01_kepler_equation_newton.py"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "x4s.scivis_storypack.v1",
+  "story_id": "scivis_cat01_arma_iir",
+  "l3_uid": 1042,
+  "catcore_iso_id": "CAT-COMP-01",
+  "lean4_theorem": "AI4Math.CatCompression.arma_iir_rational_shift_equiv",
+  "title_zh": "从时间序列到降噪耳机：ARMA 与 FIR/IIR 的范畴同构",
+  "title_en": "ARMA <-> FIR/IIR Rational Shift Equivalence",
+  "intuition_hook": "为什么预测股价的 ARMA 和降噪耳机的 IIR 滤波器是同一张电路图？",
+  "misconception_flip": "统计与信号处理并非两套理论，Z 变换把两者压缩成同一个有理传递函数 H(z)=B(z)/A(z)。",
+  "visual_beats": [
+    {
+      "beat": 1,
+      "sec": 4.0,
+      "visual": "delay_register",
+      "formula": "H(z) = B(z) / A(z)",
+      "caption_zh": "把过去输入与过去输出连成反馈环，这就是 ARMA 与 IIR 的共同骨架"
+    },
+    {
+      "beat": 2,
+      "sec": 5.0,
+      "visual": "pole_zero_circle",
+      "formula": "|p_k| < 1",
+      "caption_zh": "只要极点落在单位圆内，系统就永远稳定收敛不会啸叫"
+    },
+    {
+      "beat": 3,
+      "sec": 4.0,
+      "visual": "biquad_waveform",
+      "formula": "y[n] = sum b_k x[n-k] - sum a_k y[n-k]",
+      "caption_zh": "一段 10 行 Biquad 代码同时运行经济学预测与主动降噪"
+    }
+  ],
+  "render_targets": [
+    "manim",
+    "svg_fastmd",
+    "storyn_v8"
+  ],
+  "source_public_refs": [
+    "tree/x4s_science_tree_v2.json",
+    "catcore/cat_witnesses/AI4Math/CatCompression.lean",
+    "algorithms/Bridge_MVPs/BRG_DSP_01_biquad_iir_arma/BRG_DSP_01_biquad_iir_arma.py"
+  ]
+}

@@ -1,0 +1,33 @@
+name: Awesome Theorems Public CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  verify-open-skeleton:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify X4S Science Tree v2 SDK (8 -> 243 -> 3,399)
+        run: python3 tree/x4s_tree_sdk.py
+      - name: Verify 48 Scientific Bridge MVPs
+        run: |
+          python3 -c '
+          import importlib.util, pathlib
+          files = sorted(pathlib.Path("algorithms/Bridge_MVPs").glob("*/*.py"))
+          assert len(files) == 48, f"Expected 48 bridges, got {len(files)}"
+          for p in files:
+              spec = importlib.util.spec_from_file_location(p.stem, p)
+              mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod); mod.selftest()
+          print("CI PASS: 48/48 Scientific Bridge MVPs verified")
+          '
+      - name: Verify Sci-Vis 12 CatCore Showcases & Explorer
+        run: |
+          python3 scivis/storypack_compiler.py
+          python3 scivis/explorer/build_3click_atlas.py
+      - name: Run Air-Gap Zero-Leak & MIT-NC Gate
+        run: python3 verify/airgap_scanner.py .
